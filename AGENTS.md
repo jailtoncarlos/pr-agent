@@ -69,3 +69,9 @@ PR-Agent automates AI-assisted reviews for pull requests across multiple git pro
 - Secrets should be supplied through environment variables (see usages in `tests/e2e_tests/test_github_app.py` and `tests/health_test/main.py`); do not persist them in code or configuration files.
 - Adjust runtime behavior by overriding keys in `.pr_agent.toml` or by supplying repository-specific Dynaconf files; keep overrides minimal and documented inside the PR description.
 - Review `SECURITY.md` before disclosing vulnerabilities and follow its contact instructions for responsible reporting.
+
+## Modelo padrão ao abrir pull requests
+
+Use o [template padrão de PR da conta](https://github.com/jailtoncarlos/.github/blob/main/pull_request_template.md) ao abrir o PR. Na interface do GitHub, mantenha o conteúdo que vier preenchido; se usar CLI/API, leia o arquivo padrão e use-o como base do corpo do PR, em vez de montar um corpo sem o checklist. Não crie cópias locais da base comum.
+
+Preencha os campos e evidências no SHA atual e mantenha as regras específicas deste repositório. A conferência pós-merge fica vinculada à issue de origem, com responsável e evidência esperada, sem marcar a caixa antes da verificação. Este modelo não altera aprovações, checks obrigatórios nem autoridade de merge.
